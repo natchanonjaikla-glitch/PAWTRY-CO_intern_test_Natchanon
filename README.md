@@ -1,6 +1,6 @@
 # PAWTRY CO - Internship Test (Software Engineer)
 
-แบบทดสอบสำหรับการคัดเลือกนักศึกษาฝึกงาน ตำแหน่ง Software Engineer
+แบบทดสอบสำหรับการคัดเลือกนักศึกษาฝึกงาน ตำแหน่ง ai engineer
 จัดทำโดย **ณัฐชนนท์ ใจกล้า (Natchanon Jaikla)**
 
 ## โครงสร้างโปรเจกต์
